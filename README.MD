@@ -226,16 +226,6 @@ hermes
 * **Novas skills defensivas:** expandir o projeto com uma skill de testes de segurança defensivos e/ou trilha de estudos em cibersegurança.
 * **Integração DevSecOps:** levar a revisão de código seguro para o fluxo de desenvolvimento antes da produção.
 
----
-
-## ✅ Checklist Antes de Submeter na DIO
-
-* [x] A skill nova (`vulnerability-analysis`) tem o `SKILL.md` com `name` e `description` e aparece no `AGENTS.md`.
-* [x] Os testes usam apenas código (`app.py`) e servidores próprios, de laboratório.
-* [x] Todo arquivo e toda pasta citada no `README.md` existem e têm conteúdo.
-* [x] Evidências (prints da análise do `app.py` e das perguntas de contexto do agente) salvas na pasta `imagens/` em `.png`.
-* [ ] Confirmar que o repositório no GitHub está **público**, na sua conta, com nome legível em minúsculas e sem acentos.
-* [ ] Enviar o **link do repositório** (e não de um arquivo específico) na entrega do desafio.
 
 ---
 
